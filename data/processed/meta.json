@@ -1,0 +1,105 @@
+{
+  "tiers": [
+    "Low",
+    "Mid",
+    "High"
+  ],
+  "tier_cuts": {
+    "low_max": 1,
+    "mid_max": 3
+  },
+  "tier_counts": {
+    "Low": 1321,
+    "Mid": 1191,
+    "High": 684
+  },
+  "functional_flags": [
+    "supports_vision",
+    "supports_pdf_input",
+    "supports_audio_input",
+    "supports_audio_output",
+    "supports_video_input",
+    "supports_reasoning",
+    "supports_function_calling",
+    "supports_web_search",
+    "supports_computer_use"
+  ],
+  "developers": [
+    "OpenAI",
+    "Alibaba",
+    "Anthropic",
+    "Meta",
+    "DeepSeek",
+    "Mistral AI",
+    "Google",
+    "Zhipu AI (Z.ai)",
+    "Other"
+  ],
+  "free_band_y": 0.0062,
+  "y_min": 0.004,
+  "band_top": 0.0095,
+  "off_scale_y": 0.0045,
+  "first_week": "2023-09-18",
+  "last_week": "2026-09-28",
+  "default_ladder_model_key": "OpenAI|gpt-oss-120b",
+  "n_listings": 3196,
+  "n_ladder_models": 1608,
+  "n_multi_provider_models": 429,
+  "missing_snapshot_weeks": [
+    "2023-10-02",
+    "2023-12-18"
+  ],
+  "batches": [
+    {
+      "week": "2026-09-14",
+      "n": 328,
+      "top_vendor": "openrouter",
+      "top_share": 0.47,
+      "new_model": 135,
+      "extra_seller": 193
+    },
+    {
+      "week": "2026-08-31",
+      "n": 289,
+      "top_vendor": "openrouter",
+      "top_share": 0.39,
+      "new_model": 98,
+      "extra_seller": 191
+    },
+    {
+      "week": "2025-12-08",
+      "n": 223,
+      "top_vendor": "fireworks_ai",
+      "top_share": 0.93,
+      "new_model": 201,
+      "extra_seller": 22
+    },
+    {
+      "week": "2026-08-24",
+      "n": 199,
+      "top_vendor": "deepinfra",
+      "top_share": 0.34,
+      "new_model": 125,
+      "extra_seller": 74
+    },
+    {
+      "week": "2026-09-21",
+      "n": 182,
+      "top_vendor": "bedrock",
+      "top_share": 0.3,
+      "new_model": 126,
+      "extra_seller": 56
+    }
+  ],
+  "notes": [
+    "137 catalogue chat listings are absent from the history; first_listed_week from the catalogue is used for them",
+    "first_listed_week agrees with history for 98.9% of listings",
+    "catalogue price equals final-week history price for 100.0% of 3196 comparable listings",
+    "dropped 144 listings with no input price (4.3%)",
+    "1 paid listing(s) priced below $0.0095 drawn as off-scale marker(s): flux-1-dev-controlnet-union ($0.001)",
+    "122 listings have no context window (drawn at the minimum size)",
+    "entry_kind: new_model 2,091, extra_seller 1,094, preexisting 11",
+    "ladder: 1608 models (1608 total, 429 with >= 2 providers); free listings excluded: no log position",
+    "history has 2 missing weekly snapshots: 2023-10-02, 2023-12-18"
+  ]
+}

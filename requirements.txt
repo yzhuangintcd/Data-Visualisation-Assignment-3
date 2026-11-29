@@ -1,0 +1,6 @@
+altair>=6.0
+pandas>=2.2
+numpy>=1.26
+vl-convert-python>=1.7
+# only for the page screenshot and the interaction tests:
+playwright>=1.45
